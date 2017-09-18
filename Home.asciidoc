@@ -1,6 +1,8 @@
 == git-lfs tutorial
 Alija Sabic, link:mailto:sabic.alija@gmail.com?subject=GitHub:&#160;git-lfs-intro[sabic.alija@gmail.com]
 
+:toc: left
+
 == Setup git repository with *git-lfs*
 
 This repository whas setup using following commands:
